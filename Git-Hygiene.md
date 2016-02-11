@@ -9,12 +9,18 @@ Also useful: `git commit --amend` will add your changes to the previous commit i
 3. [Use a good commit message](https://github.com/spring-projects/spring-framework/blob/30bce7/CONTRIBUTING.md#format-commit-messages)
 
 4. Rebase to master. When a PR is merged to master, any active branches will be out of date and not ready to merge. **Do not merge master into your branch.** Instead, make sure your `master` branch is up to date:
-`git checkout master`
-`git pull`
+```
+git checkout master
+git pull
+```
 Then rebase your branch on `master`:
-`git checkout _my-branch_`
-`git rebase master`
+```
+git checkout _my-branch_
+git rebase master
+```
 If there are any conflicts you need to resolve, it will suspend the rebase for you to fix them. Then do:
-`git add .`
-`git rebase --continue`
+```
+git add .
+git rebase --continue
+```
 It will do one round of conflict-checking for each commit in your branch, so you see why it's helpful to have squashed your commits down to one. When the rebase is done, your branch will be up to date with master and ready to issue a PR if you are.
