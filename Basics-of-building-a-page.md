@@ -6,8 +6,9 @@ call `this.update()` to cause the changes to be reflected in the view. This is a
 in modern frameworks. See the superviews page for particulars of writing templates.
 
 Two shortcomings of this particular framework are that
+
 1. HTML content cannot be inserted via template
-2. sub-components cannot be inserted via template
+1. sub-components cannot be inserted via template
 
 To regularize HTML insertion, I created a helper (in the file `~/helpers/$`). It scans the HTML for tags
 with `data-html` attributes and uses the value of those attributes as the index into the model. For
