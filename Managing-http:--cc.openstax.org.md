@@ -1,6 +1,7 @@
-Notes: Go to https://open-stax.squarespace.com/config/
+Go to https://open-stax.squarespace.com/config/
 (login is necessary, cc.openstax.org/config also takes you there)
-To upload files:
+
+# Uploading Files
 * click the + next to Not Linked
 * Choose Link
 * Click "Click to add URL"
