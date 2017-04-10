@@ -4,9 +4,9 @@ Gulp 4 - Task master for everything
 
 autoprefixer supports whatever old browsers you specify (CSS)
 
-jspm - like webpack with bower, closely associated with SystemJS
-See jspm-builder.js
-We don't put everything into one file in HTTP-2. How do we do it?
+jspm - like webpack with bower, closely associated with SystemJS  
+See jspm-builder.js  
+We don't put everything into one file in HTTP-2. How do we do it?  
 - all 3rd party dependencies are bundled together
 - HTML, CSS, JS are separate now, but could be bundled
 - Files are multiplexed, all on one connection
