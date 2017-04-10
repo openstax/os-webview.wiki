@@ -23,8 +23,9 @@ jspm inspect shows system dependencies
 
 ## Updating tools
 
+`jspm update` (or `install`) will update all packages according to what JSPM thinks is safe  
 nodecheckupdate ([ncu](https://github.com/tjunnone/npm-check-updates))  
-`jspm update` (or `install`) will update all
+`ncu -u` will update outdated NPM packages. This may not be dependency-safe.
 
 ## Removing a tool
 
