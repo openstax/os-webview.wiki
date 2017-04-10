@@ -23,7 +23,7 @@ jspm inspect shows system dependencies
 
 ## Updating tools
 
-nodecheckupdate (ncu)[https://github.com/tjunnone/npm-check-updates]
+nodecheckupdate ([ncu](https://github.com/tjunnone/npm-check-updates))  
 `jspm update` (or `install`) will update all
 
 ## Removing a tool
