@@ -23,10 +23,14 @@ jspm inspect shows system dependencies
 
 ## Updating tools
 
+There is a script in `script/update` that will run the update tools and rebuild.
+After running it, if `jspm.config.js` shows `superb` version 0.2.15, you will need to hand-edit that
+back down to 0.2.13.
+
 `jspm update` (or `install`) will update all packages according to what JSPM thinks is safe  
 
 ### nodecheckupdate ([ncu](https://github.com/tjunnone/npm-check-updates))  
-`ncu -u` will update outdated NPM packages. This may not be dependency-safe.
+`ncu -u` will update outdated NPM packages.
 Individual NPM packages can be updated with  
 `ncu -u packagename [anotherpackage...]`
 `npm install`
