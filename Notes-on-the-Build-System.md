@@ -21,10 +21,10 @@ jspm inspect shows system dependencies
 
 `jspm install superb=npm:superb.js`
 
-## Updating a tool
+## Updating tools
 
-nodecheckupdate (ncu)
-`jspm upgrade` (or `install`)
+nodecheckupdate (ncu)[https://github.com/tjunnone/npm-check-updates]
+`jspm update` (or `install`) will update all
 
 ## Removing a tool
 
